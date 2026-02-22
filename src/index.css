@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-lato: "Lato", sans-serif;
+  --color-light: #e6f9f2 ;
+  --color-light-hover: #daf6ef ;
+  --color-light-active: #b2ecd5;
+  --color-primary: #06c279 ;
+  --color-primary-hover: #05af6d ;
+  --color-primary-active: #059b61 ;
+  --color-dark: #05925b ;
+  --color-dark-hover: #047449 ;
+  --color-dark-active: #035736 ;
+  --color-darker: #02442a ;
+  --color-secondary: #717171 ;
+}
